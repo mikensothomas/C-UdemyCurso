@@ -1,0 +1,14 @@
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\QuatroValores\QuatroValores\bin\Debug\net10.0\QuatroValores.exe
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\QuatroValores\QuatroValores\bin\Debug\net10.0\QuatroValores.deps.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\QuatroValores\QuatroValores\bin\Debug\net10.0\QuatroValores.runtimeconfig.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\QuatroValores\QuatroValores\bin\Debug\net10.0\QuatroValores.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\QuatroValores\QuatroValores\bin\Debug\net10.0\QuatroValores.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\QuatroValores\QuatroValores\obj\Debug\net10.0\QuatroValores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\QuatroValores\QuatroValores\obj\Debug\net10.0\QuatroValores.AssemblyInfoInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\QuatroValores\QuatroValores\obj\Debug\net10.0\QuatroValores.AssemblyInfo.cs
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\QuatroValores\QuatroValores\obj\Debug\net10.0\QuatroValores.csproj.CoreCompileInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\QuatroValores\QuatroValores\obj\Debug\net10.0\QuatroValores.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\QuatroValores\QuatroValores\obj\Debug\net10.0\refint\QuatroValores.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\QuatroValores\QuatroValores\obj\Debug\net10.0\QuatroValores.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\QuatroValores\QuatroValores\obj\Debug\net10.0\QuatroValores.genruntimeconfig.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\QuatroValores\QuatroValores\obj\Debug\net10.0\ref\QuatroValores.dll

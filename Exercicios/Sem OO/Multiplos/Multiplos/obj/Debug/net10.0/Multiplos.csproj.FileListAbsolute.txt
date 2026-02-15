@@ -1,0 +1,14 @@
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Multiplos\Multiplos\bin\Debug\net10.0\Multiplos.exe
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Multiplos\Multiplos\bin\Debug\net10.0\Multiplos.deps.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Multiplos\Multiplos\bin\Debug\net10.0\Multiplos.runtimeconfig.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Multiplos\Multiplos\bin\Debug\net10.0\Multiplos.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Multiplos\Multiplos\bin\Debug\net10.0\Multiplos.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Multiplos\Multiplos\obj\Debug\net10.0\Multiplos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Multiplos\Multiplos\obj\Debug\net10.0\Multiplos.AssemblyInfoInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Multiplos\Multiplos\obj\Debug\net10.0\Multiplos.AssemblyInfo.cs
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Multiplos\Multiplos\obj\Debug\net10.0\Multiplos.csproj.CoreCompileInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Multiplos\Multiplos\obj\Debug\net10.0\Multiplos.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Multiplos\Multiplos\obj\Debug\net10.0\refint\Multiplos.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Multiplos\Multiplos\obj\Debug\net10.0\Multiplos.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Multiplos\Multiplos\obj\Debug\net10.0\Multiplos.genruntimeconfig.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Multiplos\Multiplos\obj\Debug\net10.0\ref\Multiplos.dll

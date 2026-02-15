@@ -1,0 +1,14 @@
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Variaveis\Variaveis\obj\Debug\net10.0\Variaveis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Variaveis\Variaveis\obj\Debug\net10.0\Variaveis.AssemblyInfoInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Variaveis\Variaveis\obj\Debug\net10.0\Variaveis.AssemblyInfo.cs
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Variaveis\Variaveis\obj\Debug\net10.0\Variaveis.csproj.CoreCompileInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Variaveis\Variaveis\bin\Debug\net10.0\Variaveis.exe
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Variaveis\Variaveis\bin\Debug\net10.0\Variaveis.deps.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Variaveis\Variaveis\bin\Debug\net10.0\Variaveis.runtimeconfig.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Variaveis\Variaveis\bin\Debug\net10.0\Variaveis.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Variaveis\Variaveis\bin\Debug\net10.0\Variaveis.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Variaveis\Variaveis\obj\Debug\net10.0\Variaveis.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Variaveis\Variaveis\obj\Debug\net10.0\refint\Variaveis.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Variaveis\Variaveis\obj\Debug\net10.0\Variaveis.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Variaveis\Variaveis\obj\Debug\net10.0\Variaveis.genruntimeconfig.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Variaveis\Variaveis\obj\Debug\net10.0\ref\Variaveis.dll

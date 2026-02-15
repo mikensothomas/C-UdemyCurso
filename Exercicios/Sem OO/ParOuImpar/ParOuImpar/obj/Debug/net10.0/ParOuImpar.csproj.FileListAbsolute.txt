@@ -1,0 +1,14 @@
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\ParOuImpar\ParOuImpar\bin\Debug\net10.0\ParOuImpar.exe
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\ParOuImpar\ParOuImpar\bin\Debug\net10.0\ParOuImpar.deps.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\ParOuImpar\ParOuImpar\bin\Debug\net10.0\ParOuImpar.runtimeconfig.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\ParOuImpar\ParOuImpar\bin\Debug\net10.0\ParOuImpar.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\ParOuImpar\ParOuImpar\bin\Debug\net10.0\ParOuImpar.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\ParOuImpar\ParOuImpar\obj\Debug\net10.0\ParOuImpar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\ParOuImpar\ParOuImpar\obj\Debug\net10.0\ParOuImpar.AssemblyInfoInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\ParOuImpar\ParOuImpar\obj\Debug\net10.0\ParOuImpar.AssemblyInfo.cs
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\ParOuImpar\ParOuImpar\obj\Debug\net10.0\ParOuImpar.csproj.CoreCompileInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\ParOuImpar\ParOuImpar\obj\Debug\net10.0\ParOuImpar.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\ParOuImpar\ParOuImpar\obj\Debug\net10.0\refint\ParOuImpar.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\ParOuImpar\ParOuImpar\obj\Debug\net10.0\ParOuImpar.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\ParOuImpar\ParOuImpar\obj\Debug\net10.0\ParOuImpar.genruntimeconfig.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\ParOuImpar\ParOuImpar\obj\Debug\net10.0\ref\ParOuImpar.dll

@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\win11\\OneDrive\\Desktop\\C#UdemyCurso\\Exercicios\\Retangulo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A905B8EE-6E2E-4FA5-9D0B-A8BB3514B200}|Retangulo\\Retangulo.csproj|c:\\users\\win11\\onedrive\\desktop\\c#udemycurso\\exercicios\\retangulo\\retangulo\\dadosretangulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A905B8EE-6E2E-4FA5-9D0B-A8BB3514B200}|Retangulo\\Retangulo.csproj|solutionrelative:retangulo\\dadosretangulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A905B8EE-6E2E-4FA5-9D0B-A8BB3514B200}|Retangulo\\Retangulo.csproj|c:\\users\\win11\\onedrive\\desktop\\c#udemycurso\\exercicios\\retangulo\\retangulo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A905B8EE-6E2E-4FA5-9D0B-A8BB3514B200}|Retangulo\\Retangulo.csproj|solutionrelative:retangulo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DadosRetangulo.cs",
+              "DocumentMoniker": "C:\\Users\\win11\\OneDrive\\Desktop\\C#UdemyCurso\\Exercicios\\Retangulo\\Retangulo\\DadosRetangulo.cs",
+              "RelativeDocumentMoniker": "Retangulo\\DadosRetangulo.cs",
+              "ToolTip": "C:\\Users\\win11\\OneDrive\\Desktop\\C#UdemyCurso\\Exercicios\\Retangulo\\Retangulo\\DadosRetangulo.cs",
+              "RelativeToolTip": "Retangulo\\DadosRetangulo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T13:12:57.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\win11\\OneDrive\\Desktop\\C#UdemyCurso\\Exercicios\\Retangulo\\Retangulo\\Program.cs",
+              "RelativeDocumentMoniker": "Retangulo\\Program.cs",
+              "ToolTip": "C:\\Users\\win11\\OneDrive\\Desktop\\C#UdemyCurso\\Exercicios\\Retangulo\\Retangulo\\Program.cs",
+              "RelativeToolTip": "Retangulo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T13:12:12.612Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

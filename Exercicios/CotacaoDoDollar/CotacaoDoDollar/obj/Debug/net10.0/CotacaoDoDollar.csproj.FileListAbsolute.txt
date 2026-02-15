@@ -1,0 +1,14 @@
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\CotacaoDoDollar\CotacaoDoDollar\bin\Debug\net10.0\CotacaoDoDollar.exe
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\CotacaoDoDollar\CotacaoDoDollar\bin\Debug\net10.0\CotacaoDoDollar.deps.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\CotacaoDoDollar\CotacaoDoDollar\bin\Debug\net10.0\CotacaoDoDollar.runtimeconfig.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\CotacaoDoDollar\CotacaoDoDollar\bin\Debug\net10.0\CotacaoDoDollar.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\CotacaoDoDollar\CotacaoDoDollar\bin\Debug\net10.0\CotacaoDoDollar.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\CotacaoDoDollar\CotacaoDoDollar\obj\Debug\net10.0\CotacaoDoDollar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\CotacaoDoDollar\CotacaoDoDollar\obj\Debug\net10.0\CotacaoDoDollar.AssemblyInfoInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\CotacaoDoDollar\CotacaoDoDollar\obj\Debug\net10.0\CotacaoDoDollar.AssemblyInfo.cs
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\CotacaoDoDollar\CotacaoDoDollar\obj\Debug\net10.0\CotacaoDoDollar.csproj.CoreCompileInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\CotacaoDoDollar\CotacaoDoDollar\obj\Debug\net10.0\CotacaoDoDollar.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\CotacaoDoDollar\CotacaoDoDollar\obj\Debug\net10.0\refint\CotacaoDoDollar.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\CotacaoDoDollar\CotacaoDoDollar\obj\Debug\net10.0\CotacaoDoDollar.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\CotacaoDoDollar\CotacaoDoDollar\obj\Debug\net10.0\CotacaoDoDollar.genruntimeconfig.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\CotacaoDoDollar\CotacaoDoDollar\obj\Debug\net10.0\ref\CotacaoDoDollar.dll

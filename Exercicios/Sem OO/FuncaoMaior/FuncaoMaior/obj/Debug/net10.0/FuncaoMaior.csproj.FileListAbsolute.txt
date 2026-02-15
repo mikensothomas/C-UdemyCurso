@@ -1,0 +1,14 @@
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\FuncaoMaior\FuncaoMaior\bin\Debug\net10.0\FuncaoMaior.exe
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\FuncaoMaior\FuncaoMaior\bin\Debug\net10.0\FuncaoMaior.deps.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\FuncaoMaior\FuncaoMaior\bin\Debug\net10.0\FuncaoMaior.runtimeconfig.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\FuncaoMaior\FuncaoMaior\bin\Debug\net10.0\FuncaoMaior.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\FuncaoMaior\FuncaoMaior\bin\Debug\net10.0\FuncaoMaior.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\FuncaoMaior\FuncaoMaior\obj\Debug\net10.0\FuncaoMaior.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\FuncaoMaior\FuncaoMaior\obj\Debug\net10.0\FuncaoMaior.AssemblyInfoInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\FuncaoMaior\FuncaoMaior\obj\Debug\net10.0\FuncaoMaior.AssemblyInfo.cs
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\FuncaoMaior\FuncaoMaior\obj\Debug\net10.0\FuncaoMaior.csproj.CoreCompileInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\FuncaoMaior\FuncaoMaior\obj\Debug\net10.0\FuncaoMaior.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\FuncaoMaior\FuncaoMaior\obj\Debug\net10.0\refint\FuncaoMaior.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\FuncaoMaior\FuncaoMaior\obj\Debug\net10.0\FuncaoMaior.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\FuncaoMaior\FuncaoMaior\obj\Debug\net10.0\FuncaoMaior.genruntimeconfig.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\FuncaoMaior\FuncaoMaior\obj\Debug\net10.0\ref\FuncaoMaior.dll

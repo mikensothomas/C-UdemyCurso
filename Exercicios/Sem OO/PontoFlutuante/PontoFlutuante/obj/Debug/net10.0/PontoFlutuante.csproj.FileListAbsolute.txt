@@ -1,0 +1,14 @@
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\PontoFlutuante\PontoFlutuante\bin\Debug\net10.0\PontoFlutuante.exe
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\PontoFlutuante\PontoFlutuante\bin\Debug\net10.0\PontoFlutuante.deps.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\PontoFlutuante\PontoFlutuante\bin\Debug\net10.0\PontoFlutuante.runtimeconfig.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\PontoFlutuante\PontoFlutuante\bin\Debug\net10.0\PontoFlutuante.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\PontoFlutuante\PontoFlutuante\bin\Debug\net10.0\PontoFlutuante.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\PontoFlutuante\PontoFlutuante\obj\Debug\net10.0\PontoFlutuante.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\PontoFlutuante\PontoFlutuante\obj\Debug\net10.0\PontoFlutuante.AssemblyInfoInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\PontoFlutuante\PontoFlutuante\obj\Debug\net10.0\PontoFlutuante.AssemblyInfo.cs
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\PontoFlutuante\PontoFlutuante\obj\Debug\net10.0\PontoFlutuante.csproj.CoreCompileInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\PontoFlutuante\PontoFlutuante\obj\Debug\net10.0\PontoFlutuante.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\PontoFlutuante\PontoFlutuante\obj\Debug\net10.0\refint\PontoFlutuante.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\PontoFlutuante\PontoFlutuante\obj\Debug\net10.0\PontoFlutuante.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\PontoFlutuante\PontoFlutuante\obj\Debug\net10.0\PontoFlutuante.genruntimeconfig.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\PontoFlutuante\PontoFlutuante\obj\Debug\net10.0\ref\PontoFlutuante.dll

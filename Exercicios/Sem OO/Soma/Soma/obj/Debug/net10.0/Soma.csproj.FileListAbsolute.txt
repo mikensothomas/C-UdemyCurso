@@ -1,0 +1,14 @@
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Soma\Soma\bin\Debug\net10.0\Soma.exe
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Soma\Soma\bin\Debug\net10.0\Soma.deps.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Soma\Soma\bin\Debug\net10.0\Soma.runtimeconfig.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Soma\Soma\bin\Debug\net10.0\Soma.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Soma\Soma\bin\Debug\net10.0\Soma.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Soma\Soma\obj\Debug\net10.0\Soma.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Soma\Soma\obj\Debug\net10.0\Soma.AssemblyInfoInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Soma\Soma\obj\Debug\net10.0\Soma.AssemblyInfo.cs
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Soma\Soma\obj\Debug\net10.0\Soma.csproj.CoreCompileInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Soma\Soma\obj\Debug\net10.0\Soma.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Soma\Soma\obj\Debug\net10.0\refint\Soma.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Soma\Soma\obj\Debug\net10.0\Soma.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Soma\Soma\obj\Debug\net10.0\Soma.genruntimeconfig.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Soma\Soma\obj\Debug\net10.0\ref\Soma.dll

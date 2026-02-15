@@ -1,0 +1,14 @@
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\HoraDoJogo\HoraDoJogo\bin\Debug\net10.0\HoraDoJogo.exe
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\HoraDoJogo\HoraDoJogo\bin\Debug\net10.0\HoraDoJogo.deps.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\HoraDoJogo\HoraDoJogo\bin\Debug\net10.0\HoraDoJogo.runtimeconfig.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\HoraDoJogo\HoraDoJogo\bin\Debug\net10.0\HoraDoJogo.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\HoraDoJogo\HoraDoJogo\bin\Debug\net10.0\HoraDoJogo.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\HoraDoJogo\HoraDoJogo\obj\Debug\net10.0\HoraDoJogo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\HoraDoJogo\HoraDoJogo\obj\Debug\net10.0\HoraDoJogo.AssemblyInfoInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\HoraDoJogo\HoraDoJogo\obj\Debug\net10.0\HoraDoJogo.AssemblyInfo.cs
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\HoraDoJogo\HoraDoJogo\obj\Debug\net10.0\HoraDoJogo.csproj.CoreCompileInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\HoraDoJogo\HoraDoJogo\obj\Debug\net10.0\HoraDoJogo.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\HoraDoJogo\HoraDoJogo\obj\Debug\net10.0\refint\HoraDoJogo.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\HoraDoJogo\HoraDoJogo\obj\Debug\net10.0\HoraDoJogo.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\HoraDoJogo\HoraDoJogo\obj\Debug\net10.0\HoraDoJogo.genruntimeconfig.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\HoraDoJogo\HoraDoJogo\obj\Debug\net10.0\ref\HoraDoJogo.dll

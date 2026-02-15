@@ -1,0 +1,14 @@
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Retangulo\Retangulo\bin\Debug\net10.0\Retangulo.exe
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Retangulo\Retangulo\bin\Debug\net10.0\Retangulo.deps.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Retangulo\Retangulo\bin\Debug\net10.0\Retangulo.runtimeconfig.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Retangulo\Retangulo\bin\Debug\net10.0\Retangulo.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Retangulo\Retangulo\bin\Debug\net10.0\Retangulo.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Retangulo\Retangulo\obj\Debug\net10.0\Retangulo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Retangulo\Retangulo\obj\Debug\net10.0\Retangulo.AssemblyInfoInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Retangulo\Retangulo\obj\Debug\net10.0\Retangulo.AssemblyInfo.cs
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Retangulo\Retangulo\obj\Debug\net10.0\Retangulo.csproj.CoreCompileInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Retangulo\Retangulo\obj\Debug\net10.0\Retangulo.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Retangulo\Retangulo\obj\Debug\net10.0\refint\Retangulo.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Retangulo\Retangulo\obj\Debug\net10.0\Retangulo.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Retangulo\Retangulo\obj\Debug\net10.0\Retangulo.genruntimeconfig.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Retangulo\Retangulo\obj\Debug\net10.0\ref\Retangulo.dll

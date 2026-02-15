@@ -1,0 +1,14 @@
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Peca\Peca\bin\Debug\net10.0\Peca.exe
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Peca\Peca\bin\Debug\net10.0\Peca.deps.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Peca\Peca\bin\Debug\net10.0\Peca.runtimeconfig.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Peca\Peca\bin\Debug\net10.0\Peca.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Peca\Peca\bin\Debug\net10.0\Peca.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Peca\Peca\obj\Debug\net10.0\Peca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Peca\Peca\obj\Debug\net10.0\Peca.AssemblyInfoInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Peca\Peca\obj\Debug\net10.0\Peca.AssemblyInfo.cs
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Peca\Peca\obj\Debug\net10.0\Peca.csproj.CoreCompileInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Peca\Peca\obj\Debug\net10.0\Peca.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Peca\Peca\obj\Debug\net10.0\refint\Peca.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Peca\Peca\obj\Debug\net10.0\Peca.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Peca\Peca\obj\Debug\net10.0\Peca.genruntimeconfig.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\Peca\Peca\obj\Debug\net10.0\ref\Peca.dll

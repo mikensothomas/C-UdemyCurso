@@ -1,0 +1,14 @@
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Raio\Raio\bin\Debug\net10.0\Raio.exe
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Raio\Raio\bin\Debug\net10.0\Raio.deps.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Raio\Raio\bin\Debug\net10.0\Raio.runtimeconfig.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Raio\Raio\bin\Debug\net10.0\Raio.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Raio\Raio\bin\Debug\net10.0\Raio.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Raio\Raio\obj\Debug\net10.0\Raio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Raio\Raio\obj\Debug\net10.0\Raio.AssemblyInfoInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Raio\Raio\obj\Debug\net10.0\Raio.AssemblyInfo.cs
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Raio\Raio\obj\Debug\net10.0\Raio.csproj.CoreCompileInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Raio\Raio\obj\Debug\net10.0\Raio.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Raio\Raio\obj\Debug\net10.0\refint\Raio.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Raio\Raio\obj\Debug\net10.0\Raio.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Raio\Raio\obj\Debug\net10.0\Raio.genruntimeconfig.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Raio\Raio\obj\Debug\net10.0\ref\Raio.dll
