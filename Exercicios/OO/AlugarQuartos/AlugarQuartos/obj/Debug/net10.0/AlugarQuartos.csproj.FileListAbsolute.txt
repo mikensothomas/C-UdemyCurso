@@ -1,0 +1,15 @@
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\AlugarQuartos\AlugarQuartos\obj\Debug\net10.0\AlugarQuartos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\AlugarQuartos\AlugarQuartos\obj\Debug\net10.0\AlugarQuartos.AssemblyInfoInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\AlugarQuartos\AlugarQuartos\obj\Debug\net10.0\AlugarQuartos.AssemblyInfo.cs
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\AlugarQuartos\AlugarQuartos\obj\Debug\net10.0\AlugarQuartos.csproj.CoreCompileInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\AlugarQuartos\AlugarQuartos\obj\Debug\net10.0\AlugarQuartos.sourcelink.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\AlugarQuartos\AlugarQuartos\bin\Debug\net10.0\AlugarQuartos.exe
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\AlugarQuartos\AlugarQuartos\bin\Debug\net10.0\AlugarQuartos.deps.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\AlugarQuartos\AlugarQuartos\bin\Debug\net10.0\AlugarQuartos.runtimeconfig.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\AlugarQuartos\AlugarQuartos\bin\Debug\net10.0\AlugarQuartos.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\AlugarQuartos\AlugarQuartos\bin\Debug\net10.0\AlugarQuartos.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\AlugarQuartos\AlugarQuartos\obj\Debug\net10.0\AlugarQuartos.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\AlugarQuartos\AlugarQuartos\obj\Debug\net10.0\refint\AlugarQuartos.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\AlugarQuartos\AlugarQuartos\obj\Debug\net10.0\AlugarQuartos.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\AlugarQuartos\AlugarQuartos\obj\Debug\net10.0\AlugarQuartos.genruntimeconfig.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\AlugarQuartos\AlugarQuartos\obj\Debug\net10.0\ref\AlugarQuartos.dll

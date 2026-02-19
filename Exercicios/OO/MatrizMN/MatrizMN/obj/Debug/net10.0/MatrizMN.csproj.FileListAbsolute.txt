@@ -1,0 +1,15 @@
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\MatrizMN\MatrizMN\bin\Debug\net10.0\MatrizMN.exe
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\MatrizMN\MatrizMN\bin\Debug\net10.0\MatrizMN.deps.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\MatrizMN\MatrizMN\bin\Debug\net10.0\MatrizMN.runtimeconfig.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\MatrizMN\MatrizMN\bin\Debug\net10.0\MatrizMN.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\MatrizMN\MatrizMN\bin\Debug\net10.0\MatrizMN.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\MatrizMN\MatrizMN\obj\Debug\net10.0\MatrizMN.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\MatrizMN\MatrizMN\obj\Debug\net10.0\MatrizMN.AssemblyInfoInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\MatrizMN\MatrizMN\obj\Debug\net10.0\MatrizMN.AssemblyInfo.cs
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\MatrizMN\MatrizMN\obj\Debug\net10.0\MatrizMN.csproj.CoreCompileInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\MatrizMN\MatrizMN\obj\Debug\net10.0\MatrizMN.sourcelink.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\MatrizMN\MatrizMN\obj\Debug\net10.0\MatrizMN.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\MatrizMN\MatrizMN\obj\Debug\net10.0\refint\MatrizMN.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\MatrizMN\MatrizMN\obj\Debug\net10.0\MatrizMN.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\MatrizMN\MatrizMN\obj\Debug\net10.0\MatrizMN.genruntimeconfig.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\MatrizMN\MatrizMN\obj\Debug\net10.0\ref\MatrizMN.dll

@@ -1,0 +1,15 @@
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\FuncionarioList\FuncionarioList\bin\Debug\net10.0\FuncionarioList.exe
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\FuncionarioList\FuncionarioList\bin\Debug\net10.0\FuncionarioList.deps.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\FuncionarioList\FuncionarioList\bin\Debug\net10.0\FuncionarioList.runtimeconfig.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\FuncionarioList\FuncionarioList\bin\Debug\net10.0\FuncionarioList.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\FuncionarioList\FuncionarioList\bin\Debug\net10.0\FuncionarioList.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\FuncionarioList\FuncionarioList\obj\Debug\net10.0\FuncionarioList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\FuncionarioList\FuncionarioList\obj\Debug\net10.0\FuncionarioList.AssemblyInfoInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\FuncionarioList\FuncionarioList\obj\Debug\net10.0\FuncionarioList.AssemblyInfo.cs
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\FuncionarioList\FuncionarioList\obj\Debug\net10.0\FuncionarioList.csproj.CoreCompileInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\FuncionarioList\FuncionarioList\obj\Debug\net10.0\FuncionarioList.sourcelink.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\FuncionarioList\FuncionarioList\obj\Debug\net10.0\FuncionarioList.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\FuncionarioList\FuncionarioList\obj\Debug\net10.0\refint\FuncionarioList.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\FuncionarioList\FuncionarioList\obj\Debug\net10.0\FuncionarioList.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\FuncionarioList\FuncionarioList\obj\Debug\net10.0\FuncionarioList.genruntimeconfig.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\FuncionarioList\FuncionarioList\obj\Debug\net10.0\ref\FuncionarioList.dll
