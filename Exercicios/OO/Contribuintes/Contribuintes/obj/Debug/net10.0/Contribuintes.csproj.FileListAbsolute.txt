@@ -1,0 +1,15 @@
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Contribuintes\Contribuintes\bin\Debug\net10.0\Contribuintes.exe
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Contribuintes\Contribuintes\bin\Debug\net10.0\Contribuintes.deps.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Contribuintes\Contribuintes\bin\Debug\net10.0\Contribuintes.runtimeconfig.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Contribuintes\Contribuintes\bin\Debug\net10.0\Contribuintes.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Contribuintes\Contribuintes\bin\Debug\net10.0\Contribuintes.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Contribuintes\Contribuintes\obj\Debug\net10.0\Contribuintes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Contribuintes\Contribuintes\obj\Debug\net10.0\Contribuintes.AssemblyInfoInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Contribuintes\Contribuintes\obj\Debug\net10.0\Contribuintes.AssemblyInfo.cs
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Contribuintes\Contribuintes\obj\Debug\net10.0\Contribuintes.csproj.CoreCompileInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Contribuintes\Contribuintes\obj\Debug\net10.0\Contribuintes.sourcelink.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Contribuintes\Contribuintes\obj\Debug\net10.0\Contribuintes.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Contribuintes\Contribuintes\obj\Debug\net10.0\refint\Contribuintes.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Contribuintes\Contribuintes\obj\Debug\net10.0\Contribuintes.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Contribuintes\Contribuintes\obj\Debug\net10.0\Contribuintes.genruntimeconfig.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Contribuintes\Contribuintes\obj\Debug\net10.0\ref\Contribuintes.dll

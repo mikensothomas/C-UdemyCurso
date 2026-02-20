@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "U7kKbijdF/s=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\win11\\OneDrive\\Desktop\\C#UdemyCurso\\Exercicios\\OO\\Contribuintes\\Contribuintes\\Contribuintes.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\win11\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\10.0.3\\microsoft.dotnet.ilcompiler.10.0.3.nupkg.sha512",
+    "C:\\Users\\win11\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.3\\microsoft.net.illink.tasks.10.0.3.nupkg.sha512",
+    "C:\\Users\\win11\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\10.0.3\\runtime.win-x64.microsoft.dotnet.ilcompiler.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
