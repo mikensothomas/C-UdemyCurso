@@ -1,0 +1,15 @@
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Paymente\Paymente\bin\Debug\net10.0\Paymente.exe
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Paymente\Paymente\bin\Debug\net10.0\Paymente.deps.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Paymente\Paymente\bin\Debug\net10.0\Paymente.runtimeconfig.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Paymente\Paymente\bin\Debug\net10.0\Paymente.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Paymente\Paymente\bin\Debug\net10.0\Paymente.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Paymente\Paymente\obj\Debug\net10.0\Paymente.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Paymente\Paymente\obj\Debug\net10.0\Paymente.AssemblyInfoInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Paymente\Paymente\obj\Debug\net10.0\Paymente.AssemblyInfo.cs
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Paymente\Paymente\obj\Debug\net10.0\Paymente.csproj.CoreCompileInputs.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Paymente\Paymente\obj\Debug\net10.0\Paymente.sourcelink.json
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Paymente\Paymente\obj\Debug\net10.0\Paymente.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Paymente\Paymente\obj\Debug\net10.0\refint\Paymente.dll
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Paymente\Paymente\obj\Debug\net10.0\Paymente.pdb
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Paymente\Paymente\obj\Debug\net10.0\Paymente.genruntimeconfig.cache
+C:\Users\win11\OneDrive\Desktop\C#UdemyCurso\Exercicios\OO\Paymente\Paymente\obj\Debug\net10.0\ref\Paymente.dll
